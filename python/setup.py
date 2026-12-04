@@ -77,7 +77,7 @@ with os.scandir() as entries:
 print("calling setup")
 
 setup( name = "golden_seq_retriever", 
-       version = "3.4.4.post1",
+       version = "3.4.4.post2",
        cmdclass=custom_cmdclass,
        description = "Python bindings for the golden tool",
        url = "https://github.com/VeroniqueLegrand/golden",
