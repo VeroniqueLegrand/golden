@@ -71,7 +71,7 @@ Or
 
 ```
 import Golden
-entries_str=access_multi("uniprot:A0A6C0J8N5\nuniprot:A0A6C0BRH4\nuniprot:A0A6C0BRH4\n")
+entries_str=Golden.access_multi("uniprot:A0A6C0J8N5\nuniprot:A0A6C0BRH4\nuniprot:A0A6C0BRH4\n")
 print(entries_str)
 ```
 to get back a character string containing all entries.
